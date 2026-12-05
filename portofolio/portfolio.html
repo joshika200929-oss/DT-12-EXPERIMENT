@@ -1,0 +1,644 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joshika Sanaka | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f2ff;
+            color: #222;
+        }
+
+        /* Navigation */
+        nav {
+            background: #170e36;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        nav h2 {
+            color: #a78bfa;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 9px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #a78bfa;
+        }
+
+        /* Home */
+        #home {
+            min-height: 500px;
+            background: linear-gradient(
+                120deg, #24104f, #5140a8, #2375b9
+            );
+            color: white;
+            text-align: center;
+            padding: 130px 20px;
+        }
+
+        #home h1 {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        #home h1 span {
+            color: #c4b5fd;
+        }
+
+        #home p {
+            font-size: 17px;
+            margin: 20px auto;
+            max-width: 650px;
+            line-height: 1.8;
+        }
+
+        .btn {
+            display: inline-block;
+            background: white;
+            color: #39216b;
+            padding: 13px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #c4b5fd;
+        }
+
+        /* Common Sections */
+        section {
+            padding: 70px 10%;
+            text-align: center;
+            scroll-margin-top: 20px;
+        }
+
+        section h2 {
+            color: #48258b;
+            font-size: 30px;
+            margin-bottom: 25px;
+        }
+
+        section p {
+            line-height: 1.8;
+        }
+
+        /* About */
+        #about {
+            background: white;
+        }
+
+        .about-box {
+            max-width: 750px;
+            margin: auto;
+            background: #f4f0ff;
+            padding: 30px;
+            border-radius: 15px;
+            line-height: 1.9;
+        }
+
+        /* Education */
+        #education {
+            background: white;
+        }
+
+        .edu-box {
+            background: #f4f0ff;
+            padding: 25px;
+            border-radius: 12px;
+            max-width: 600px;
+            margin: auto;
+            box-shadow: 0 4px 12px #d6cafa;
+        }
+
+        .edu-box h3 {
+            color: #48258b;
+            margin-bottom: 10px;
+        }
+
+        /* Skills */
+        .skills-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .skill {
+            background: white;
+            color: #48258b;
+            width: 220px;
+            padding: 30px 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px #d6cafa;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .skill:hover {
+            background: #48258b;
+            color: white;
+            transform: translateY(-5px);
+        }
+
+        .skill .icon {
+            font-size: 35px;
+            margin-bottom: 12px;
+        }
+
+        .skill p {
+            font-size: 13px;
+            margin-top: 8px;
+        }
+
+        /* Projects */
+        #projects {
+            background: white;
+        }
+
+        .project-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .project {
+            background: #f4f0ff;
+            width: 280px;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px #d6cafa;
+            transition: 0.3s;
+        }
+
+        .project h3 {
+            color: #48258b;
+            margin-bottom: 15px;
+        }
+
+        .project:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Certificates */
+        #certificates {
+            background: #f4f2ff;
+        }
+
+        .certificate-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .certificate {
+            background: white;
+            width: 330px;
+            padding: 18px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px #d6cafa;
+            transition: 0.3s;
+        }
+
+        .certificate:hover {
+            transform: translateY(-7px);
+        }
+
+        .certificate img {
+            width: 100%;
+            height: 210px;
+            object-fit: contain;
+            background: #f8f8ff;
+            border-radius: 10px;
+        }
+
+        .certificate h3 {
+            color: #48258b;
+            margin: 15px 0 8px;
+        }
+
+        .certificate p {
+            font-size: 14px;
+            margin: 5px 0;
+        }
+
+        .certificate a {
+            display: inline-block;
+            margin-top: 12px;
+            color: #673ab7;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .certificate a:hover {
+            color: #2375b9;
+        }
+
+        /* Contact */
+        #contact {
+            background: #e9e4ff;
+        }
+
+        .contact-box {
+            background: white;
+            max-width: 550px;
+            padding: 30px;
+            margin: auto;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px #d6cafa;
+        }
+
+        .contact-box p {
+            margin: 10px;
+        }
+
+        .contact-box a {
+            color: #48258b;
+            text-decoration: none;
+            font-weight: bold;
+            overflow-wrap: anywhere;
+        }
+
+        /* Footer */
+        footer {
+            background: #170e36;
+            color: white;
+            text-align: center;
+            padding: 22px;
+            line-height: 1.8;
+        }
+
+        footer span {
+            color: #c4b5fd;
+        }
+
+        /* Responsive */
+        @media(max-width: 700px) {
+            nav {
+                justify-content: center;
+            }
+
+            nav div {
+                text-align: center;
+            }
+
+            nav a {
+                display: inline-block;
+            }
+
+            #home h1 {
+                font-size: 32px;
+            }
+
+            section {
+                padding: 50px 5%;
+            }
+
+            .certificate {
+                width: 100%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>Joshika.</h2>
+
+        <div>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#certificates">Certificates</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+
+    <!-- Home -->
+    <section id="home">
+
+        <h1>Hello, I'm <span>Joshika!</span></h1>
+
+        <h3>Engineering Student | Aspiring Developer</h3>
+
+        <p>
+            Welcome to my personal portfolio.
+
+            I am passionate about Web Development,
+            Python Programming and Generative AI.
+
+            I love learning new technologies and
+            creating innovative digital experiences.
+        </p>
+
+        <a href="#about" class="btn">
+            Explore My Portfolio
+        </a>
+
+        <a href="#projects" class="btn">
+            View My Projects
+        </a>
+
+    </section>
+
+
+    <!-- About -->
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <div class="about-box">
+            <p>
+                Hello! I am Sanaka Joshika, an engineering
+                student at NRI University of Technology.
+
+                I am passionate about technology,
+                programming and web development.
+
+                I enjoy learning Python, designing websites
+                and exploring Generative AI.
+
+                I believe in continuous learning and
+                improving my technical knowledge.
+
+                My goal is to become a skilled software
+                developer and create meaningful projects.
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- Education -->
+    <section id="education">
+
+        <h2>My Education</h2>
+
+        <div class="edu-box">
+            <h3>NRI University of Technology</h3>
+            <p>Engineering Student</p>
+            <p>Branch: Your Engineering Branch</p>
+            <p>Interested in Programming and Technology</p>
+        </div>
+
+    </section>
+
+
+    <!-- Skills -->
+    <section id="skills">
+
+        <h2>My Technical Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill">
+                <div class="icon">💻</div>
+                <h3>Web Development</h3>
+                <p>HTML, CSS and Website Design</p>
+            </div>
+
+            <div class="skill">
+                <div class="icon">🐍</div>
+                <h3>Python</h3>
+                <p>Python Programming and Basics</p>
+            </div>
+
+            <div class="skill">
+                <div class="icon">🤖</div>
+                <h3>Generative AI</h3>
+                <p>AI Tools and Image Generation</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Projects -->
+    <section id="projects">
+
+        <h2>My Projects</h2>
+
+        <div class="project-container">
+
+            <div class="project">
+                <h3>Student Information Portal</h3>
+                <p>
+                    A website designed to display
+                    student information and academic details.
+                </p>
+            </div>
+
+            <div class="project">
+                <h3>Tourism Website</h3>
+                <p>
+                    A website showcasing famous historical
+                    monuments and tourist destinations.
+                </p>
+            </div>
+
+            <div class="project">
+                <h3>Personal Portfolio</h3>
+                <p>
+                    A professional website showcasing
+                    my skills, projects and achievements.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Certificates -->
+    <section id="certificates">
+
+        <h2>My Certificates</h2>
+
+        <p>My Learning Journey and Achievements</p>
+
+        <br>
+
+        <div class="certificate-container">
+
+            <!-- Certificate 1 -->
+            <div class="certificate">
+                <img src="C:\Users\sanak\Documents\certificates\Screenshot 2026-11-05 213417.png">
+                    <alt=Claude Masterclass Certificate>
+
+                <h3>Build Once, Automate Everything</h3>
+
+                <p>Boost Your Productivity With Claude</p>
+
+                <p><b>Organization:</b> Simplilearn</p>
+
+                <p><b>Issued:</b> November 5, 2026</p>
+
+                <a href="C:\Users\sanak\Documents\certificates\Screenshot 2026-11-05 213417.png" target="_blank">
+                    View Certificate ↗
+                </a>
+
+            </div>
+
+
+            <!-- Certificate 2 -->
+            <div class="certificate">
+
+                <img src="C:\Users\sanak\Documents\certificates\Screenshot 2026-11-16 200215.png"
+                     alt="Super Agent Certificate">
+
+                <h3>Build, Orchestrate, & Deploy</h3>
+
+                <p>A Production-Ready Super Agent</p>
+
+                <p><b>Organization:</b> Simplilearn</p>
+
+                <p><b>Issued:</b> November 14, 2026</p>
+
+                <a href="C:\Users\sanak\Documents\certificates\Screenshot 2026-11-16 200215.png" target="_blank">
+                    View Certificate ↗
+                </a>
+
+            </div>
+
+
+            <!-- Certificate 3 -->
+            <div class="certificate">
+
+                <img src="C:\Users\sanak\OneDrive\Pictures\Screenshots\Screenshot 2026-12-05 214803.png"
+                     alt="AISSQ Conference Certificate">
+
+                <h3>Science, Technology and Mind</h3>
+
+                <p>14th All India Students' Conference</p>
+
+                <p><b>Event:</b> AISSQ 2026</p>
+
+                <a href="C:\Users\sanak\Documents\certificates\2026 AISSQ Certificate Of Participation-113.pdf" target="_blank">
+                    View Certificate ↗
+                </a>
+
+            </div>
+
+
+            <!-- Certificate 4 -->
+            <div class="certificate">
+
+                <img src="C:\Users\sanak\OneDrive\Pictures\Screenshots\Screenshot 2026-12-05 215040.png"
+                     alt="Responsible AI Certificate">
+
+                <h3>Introduction to Responsible AI</h3>
+
+                <p>Artificial Intelligence Learning</p>
+
+                <p><b>Issued:</b> September 17, 2026</p>
+
+                <p><b>Certificate ID:</b> 10745089</p>
+
+                <a href="C:\Users\sanak\Documents\certificates\10745089_11080234_1789637457406.pdf" target="_blank">
+                    View Certificate ↗
+                </a>
+
+            </div>
+
+
+            <!-- Certificate 5 -->
+            <div class="certificate">
+
+                <img src="C:\Users\sanak\OneDrive\Pictures\Screenshots\Screenshot 2026-12-05 215154.png"
+                     alt="Image Generation Certificate">
+
+                <h3>Introduction to Image Generation</h3>
+
+                <p>Generative AI Learning</p>
+
+                <p><b>Issued:</b> September 17, 2026</p>
+
+                <p><b>Certificate ID:</b> 10744896</p>
+
+                <a href="C:\Users\sanak\Documents\certificates\image.jpg.pdf" target="_blank">
+                    View Certificate ↗
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact -->
+    <section id="contact">
+
+        <h2>Contact Me</h2>
+
+        <div class="contact-box">
+
+            <h3>Let's Connect!</h3>
+
+            <p>
+                Email:
+                <a href="mailto:joshika200929@gmail.com">
+                    joshika200929@gmail.com
+                </a>
+            </p>
+
+            <p>Location: Andhra Pradesh, India</p>
+
+            <p>Let's connect and learn together!</p>
+
+            <a href="mailto:joshika200929@gmail.com"
+               class="btn">
+                Send Me an Email
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <h3>Joshika.</h3>
+
+        <p>Dream • Learn • Create • Achieve</p>
+
+        <p>
+            © 2026 Joshika Sanaka |
+            Designed with HTML & CSS
+        </p>
+
+    </footer>
+
+</body>
+</html>
